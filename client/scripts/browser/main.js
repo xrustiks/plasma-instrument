@@ -1,3 +1,4 @@
+import './metrics.js';
 import { initArticleGalleryLightbox } from './ui/article-gallery-lightbox.js';
 import { initArticleContentLayout } from './ui/article-content-layout.js';
 import { initClickableCardLinks } from './ui/clickable-card-links.js';

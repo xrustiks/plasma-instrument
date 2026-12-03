@@ -56,6 +56,19 @@ function applyLinkBindings(payload) {
   });
 }
 
+function applyMapBinding(payload, lang) {
+  const map = document.querySelector('[data-contact-map]');
+  const address = pickByLang(payload, 'addressRuShort', 'addressEnShort', lang);
+  if (!map || !address) {
+    return;
+  }
+
+  map.setAttribute(
+    'src',
+    `https://maps.google.com/maps?q=${encodeURIComponent(address)}&z=15&output=embed`
+  );
+}
+
 async function fetchContactsContent() {
   const response = await fetch(`${API_BASE}/contacts-content`, { cache: 'no-store' });
 
@@ -78,6 +91,7 @@ export async function initContactsContent() {
 
     applyTextBindings(payload, lang);
     applyLinkBindings(payload);
+    applyMapBinding(payload, lang);
   } catch (error) {
     console.error('[contacts-content] failed to load dynamic contacts data', error);
   }

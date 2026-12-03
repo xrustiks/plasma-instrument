@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-04-23T11:13:24.454Z",
+  "generatedAt": "2026-12-03T11:04:27.509Z",
   "ru": {
     "sections": [
       {
@@ -32,6 +32,12 @@
       },
       {
         "section": "blog",
+        "url": "sections/blog/bronze-lever/index.html",
+        "title": "Рычаг из хромистой бронзы",
+        "body": "🔹 Материал: бронза БрХ1, хромистая, износостойкая и с хорошей электро- и теплопроводностью, заказали отливку из БрХ1, проверили химию и механические свойства. 🔹 Габариты: 336 × 202 мм, масса 6,1 кг. 🔹 Отверстие Ø30 H8 и отверстие Ø15 H8, допуск в сотки миллиметра. 🔹 Конусная поверхность 1:10, которую мы доводили шабрением: пятно контакта при проверке на краску не менее 2/3 поверхности. 🔹 Коническая резьба K1/8\" под смазку и резьба M12. 🔹 Размер 190 ± 0,15 мм между ключевыми элементами."
+      },
+      {
+        "section": "blog",
         "url": "sections/blog/hannover-messe-krupneyshaya-mezhdunarodnaya-vystavka-promyshlennyh-tehnologiy/index.html",
         "title": "HANNOVER MESSE-2018. Крупнейшая международная выставка промышленных технологий",
         "body": "Специалисты компании ООО ИВЦ Плазмаинструмент посетили главную мировую промышленную выставку года Ганновер Мессе 2018, г. Ганновер, Германия. Специалисты ознакомились с современными достижениями в области производственного и технологического оборудования. Налажены контакты с зарубежными партнерами."
@@ -53,6 +59,12 @@
         "url": "sections/blog/modernizaciya-vakuumnoy-napylitelnoy-ustanovki-uvn-4m/index.html",
         "title": "Модернизация вакуумной напылительной установки УВН-4М",
         "body": "Завершены работы по модернизации оборудования вакуумной напылительной установки УВН-4М. Проведенные работы позволили сэкономить финансовые средства заказчика и увеличить производительность оборудования."
+      },
+      {
+        "section": "blog",
+        "url": "sections/blog/mould/index.html",
+        "title": "Изложница",
+        "body": "Изложница, исполнение - стальное литье 35Л ГОСТ 977-88 весом 827 кг."
       },
       {
         "section": "blog",
@@ -92,9 +104,21 @@
       },
       {
         "section": "blog",
+        "url": "sections/blog/screw-shaft/index.html",
+        "title": "Шнек-винт из нержавеющей стали",
+        "body": "Шнек-винт из нержавеющей стали с ручной полировкой рабочей поверхности и внутренней охлаждающей рубашкой"
+      },
+      {
+        "section": "blog",
         "url": "sections/blog/shpindel/index.html",
         "title": "Шпиндель пневматический",
         "body": "Компания ИВЦ Плазмаинструмент изготовила и поставила Шпиндель пневматический для станка формования шин TR72 (аналог Pirelli) флагману шинного производства России. В рамках проекта изготовления продукции компания ИВЦ Плазмаинструмент переработала конструкторскую документацию, прорисовала проект в 3Д графике, выявило узкие места и согласовала изменения конструкторской документации. Также в процессе изготовления изделия были применены семь новых технологических операций, включая глубокую расточку и шлифования, нарезания длинных внутренних пазов, глубокое сверление. Изготовлена оснастка для испытания продукции. Поставленная продукция соотвествует всем заявленным требованиям. Спасибо за доверие."
+      },
+      {
+        "section": "blog",
+        "url": "sections/blog/steel-cams/index.html",
+        "title": "Кулачки из хромистой стали",
+        "body": "Кулачки на заказ. Легированная конструкционная сталь."
       },
       {
         "section": "blog",
@@ -112,7 +136,7 @@
         "section": "contacts",
         "url": "sections/contacts/index.html",
         "title": "Контакты",
-        "body": "Главная / Контакты Связь с нами Контакты ООО «ИВЦ Плазмаинструмент» Готовы обсудить проект, модернизацию оборудования и подготовку технического решения под вашу задачу. Пн - Пт: 09:00 - 18:00 Казань, ул. Даурская, 41, оф. 7 Ответ в рабочее время Офис и реквизиты для связи Адрес 420087, Республика Татарстан, г. Казань, ул. Даурская, 41, оф. 7 Email info@plasma-instrument.com Телефон +7 (960) 085-18-03 Отправьте заявку Подготовим оптимальное техническое предложение по срокам, комплектации и стоимости под ваши требования. ОТПРАВИТЬ ЗАЯВКУ ПОЗВОНИТЬ Режим работы: Понедельник - Пятница, 09:00 - 18:00"
+        "body": "Главная / Контакты Связь с нами Контакты ООО «ИВЦ Плазмаинструмент» Готовы обсудить проект, модернизацию оборудования и подготовку технического решения под вашу задачу. Пн - Пт: 09:00 - 18:00 Казань, ул. Даурская, 41, оф. 7 Ответ в рабочее время Офис и реквизиты для связи Адрес 420087, Республика Татарстан, г. Казань, ул. Даурская, 41, оф. 7 Email info@plasma-instrument.com Телефон +7 (960) 085-18-03 Telegram @IVCPlasmainstrument Отправьте заявку Подготовим оптимальное техническое предложение по срокам, комплектации и стоимости под ваши требования. ОТПРАВИТЬ ЗАЯВКУ ПОЗВОНИТЬ Режим работы: Понедельник - Пятница, 09:00 - 18:00"
       },
       {
         "section": "projects",
@@ -262,6 +286,12 @@
       },
       {
         "section": "blog",
+        "url": "sections/blog/bronze-lever/index.html",
+        "title": "BrKh1 Chromium Bronze Lever",
+        "body": "🔹 Material: BrKh1 chromium bronze — a wear-resistant copper alloy with good electrical and thermal conductivity. We ordered a BrKh1 bronze casting and verified its chemical composition and mechanical properties. 🔹 Overall dimensions: 336 × 202 mm; weight: 6.1 kg. 🔹 Holes: Ø30 H8 and Ø15 H8, with dimensional tolerances in hundredths of a millimeter. 🔹 Tapered surface: 1:10, finished by hand scraping. The contact area, verified by a marking compound test, covers at least 2/3 of the mating surface. 🔹 Threads: K1/8\" tapered thread for lubrication and M12 metric thread. 🔹 Distance between key features: 190 ± 0.15 mm."
+      },
+      {
+        "section": "blog",
         "url": "sections/blog/hannover-messe-krupneyshaya-mezhdunarodnaya-vystavka-promyshlennyh-tehnologiy/index.html",
         "title": "HANNOVER MESSE-2018. The largest international industrial technology exhibition",
         "body": "Specialists of IVC Plazmainstrument visited the main global industrial exhibition of the year, Hannover Messe 2018, in Hannover, Germany. The team reviewed modern achievements in manufacturing and process equipment and established contacts with international partners."
@@ -283,6 +313,12 @@
         "url": "sections/blog/modernizaciya-vakuumnoy-napylitelnoy-ustanovki-uvn-4m/index.html",
         "title": "Upgrade of UVN-4M vacuum coating system",
         "body": "Modernization of the UVN-4M vacuum coating system has been completed. The work helped the customer reduce costs and improve equipment productivity."
+      },
+      {
+        "section": "blog",
+        "url": "sections/blog/mould/index.html",
+        "title": "Steel Casting Mould",
+        "body": "Steel Casting Mould, Material: Grade 35L Cast Steel (GOST 977-88), Weight: 827 kg"
       },
       {
         "section": "blog",
@@ -322,9 +358,21 @@
       },
       {
         "section": "blog",
+        "url": "sections/blog/screw-shaft/index.html",
+        "title": "Screw Shaft",
+        "body": "Stainless steel screw shaft with a hand-polished working surface and an internal cooling jacket"
+      },
+      {
+        "section": "blog",
         "url": "sections/blog/shpindel/index.html",
         "title": "Pneumatic spindle",
         "body": "The IVC Plasmainstrument company manufactured and supplied a pneumatic spindle for the tire molding machine TR72 (analogous to Pirelli) to the flagship of Russian tire production. As part of the product manufacturing project, the IVC Plasmainstrument company revised the design documentation, drew the project in 3D graphics, identified bottlenecks and agreed on changes to the design documentation. Also, during the manufacturing process of the product, seven new technological operations were applied, including deep boring and grinding, cutting long internal grooves, and deep drilling. Equipment for product testing has been manufactured. The supplied products meet all stated requirements. Thank you for your trust."
+      },
+      {
+        "section": "blog",
+        "url": "sections/blog/steel-cams/index.html",
+        "title": "Chromium Steel Cams",
+        "body": "Custom-Made Cams from Alloy Structural Steel"
       },
       {
         "section": "blog",
@@ -342,7 +390,7 @@
         "section": "contacts",
         "url": "sections/contacts/index.html",
         "title": "Contacts",
-        "body": "Home / Contacts Get in touch Contacts of IVC PlasmaInstrument LLC Ready to discuss your project, equipment modernization, and a technical solution tailored to your task. Mon - Fri: 09:00 - 18:00 Kazan, Daurskaya 41, office 7 Response during business hours Office and contact details Address 420087, Republic of Tatarstan, Kazan, Daurskaya 41, office 7 Email info@plasma-instrument.com Phone +7 (960) 085-18-03 Send a request We will prepare an optimal technical proposal on timeline, scope, and cost for your requirements. SEND REQUEST CALL Working hours: Monday - Friday, 09:00 - 18:00"
+        "body": "Home / Contacts Get in touch Contacts of IVC PlasmaInstrument LLC Ready to discuss your project, equipment modernization, and a technical solution tailored to your task. Mon - Fri: 09:00 - 18:00 Kazan, Daurskaya 41, office 7 Response during business hours Office and contact details Address 420087, Republic of Tatarstan, Kazan, Daurskaya 41, office 7 Email info@plasma-instrument.com Phone +7 (960) 085-18-03 Telegram @IVCPlasmainstrument Send a request We will prepare an optimal technical proposal on timeline, scope, and cost for your requirements. SEND REQUEST CALL Working hours: Monday - Friday, 09:00 - 18:00"
       },
       {
         "section": "projects",

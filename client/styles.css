@@ -1554,45 +1554,6 @@ body.lightbox-open {
   font-size: 0.9rem;
 }
 
-.contacts-map-card {
-  margin-top: 1rem;
-  padding: 1rem;
-}
-
-.contacts-map-card__head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.7rem;
-  margin-bottom: 0.7rem;
-  flex-wrap: wrap;
-}
-
-.contacts-map-card__head h2 {
-  margin: 0;
-  font-size: 1.2rem;
-}
-
-.contacts-map-card__head p {
-  margin: 0;
-  color: var(--text-muted);
-  font-size: 0.92rem;
-}
-
-.contacts-map-frame {
-  border: 1px solid rgba(201, 211, 219, 0.7);
-  border-radius: 10px;
-  overflow: hidden;
-  background: var(--panel-soft);
-}
-
-.contacts-map-frame iframe {
-  width: 100%;
-  height: 390px;
-  border: 0;
-  display: block;
-}
-
 .accordion {
   display: grid;
   gap: 0.85rem;
@@ -1938,10 +1899,6 @@ body.home-expressive-reveal .reveal.is-visible {
 
   .contacts-btn-call {
     display: inline-flex;
-  }
-
-  .contacts-map-frame iframe {
-    height: 300px;
   }
 
   .svc-grid {

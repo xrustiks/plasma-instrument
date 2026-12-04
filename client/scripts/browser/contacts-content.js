@@ -58,7 +58,7 @@ function applyLinkBindings(payload) {
 
 function applyMapBinding(payload, lang) {
   const map = document.querySelector('[data-contact-map]');
-  const address = pickByLang(payload, 'addressRuShort', 'addressEnShort', lang);
+  const address = pickByLang(payload, 'addressRuFull', 'addressEnFull', lang);
   if (!map || !address) {
     return;
   }

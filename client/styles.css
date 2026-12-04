@@ -2374,6 +2374,28 @@ body.modal-open {
   display: inline;
 }
 
+.contact-address-copy {
+  appearance: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+}
+
+.contact-address-copy:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.contact-copy-status:not([hidden]) {
+  color: var(--accent);
+}
+
 .modal-footer {
   padding: 1rem 2rem 2rem 2rem;
   border-top: 1px solid var(--line);

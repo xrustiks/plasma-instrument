@@ -65,7 +65,7 @@ function applyMapBinding(payload, lang) {
 
   map.setAttribute(
     'src',
-    `https://maps.google.com/maps?q=${encodeURIComponent(address)}&z=15&output=embed`
+    `https://yandex.ru/map-widget/v1/?mode=search&text=${encodeURIComponent(address)}&z=15`
   );
 }
 
